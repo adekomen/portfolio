@@ -675,7 +675,7 @@ const App: React.FC = () => {
                 style={{ border: "1px solid var(--line)" }}
               >
                 <img
-                  src="/assets/ADEKOMEN3.jpeg"
+                  src="/assets/ADEKOMEN2.jpeg"
                   alt="ADESU-FLS"
                   className="w-full h-full object-cover"
                   loading="lazy"
