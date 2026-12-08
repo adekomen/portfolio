@@ -458,7 +458,7 @@ const App: React.FC = () => {
             style={{ border: "1px solid var(--line)" }}
           >
             <img
-              src="/assets/fls2.jpg"
+              src="/assets/ADEKOMEN1.jpeg"
               alt="ADESU-FLS"
               className="w-full h-full object-cover"
               loading="lazy"
@@ -675,7 +675,7 @@ const App: React.FC = () => {
                 style={{ border: "1px solid var(--line)" }}
               >
                 <img
-                  src="/assets/lesaint2.jpg"
+                  src="/assets/ADEKOMEN3.jpeg"
                   alt="ADESU-FLS"
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -714,7 +714,7 @@ const App: React.FC = () => {
                 style={{ border: "1px solid var(--line)" }}
               >
                 <img
-                  src="/assets/lesaint4.jpg"
+                  src="/assets/ADEKOMEN.jpeg"
                   alt="Kokouvi François Adesu"
                   className="w-full h-full object-cover"
                   loading="lazy"
